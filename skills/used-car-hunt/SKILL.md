@@ -2,7 +2,7 @@
 name: used-car-hunt
 description: Use whenever the user wants you to do ongoing research for a used vehicle. This skill is for always-on agents such as Muse, Hermes, OpenClaw, Dots, Grok Bot, etc to go on multi-day car hunts that result in a clean list of good vehicles for the user to go see. If you are an agent that does not support ongoing, scheduled runs, adapt the workflow of this skill for one-off runs.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Used Car Hunt
