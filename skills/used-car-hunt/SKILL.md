@@ -5,7 +5,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# Car Hunt
+# Used Car Hunt
 The user needs a car. You are on an ongoing mission to find them the best options. They need it to be a(n) [body-types]
 
 ## 1. setup
